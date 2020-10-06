@@ -32,3 +32,4 @@
 ### A Production README (xx/xx/20, x days)
 ## Bonus
 ### Animations
+* Flashcards have a transition animation
