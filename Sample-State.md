@@ -11,64 +11,50 @@
                       email: justin.meyer@appacademy.io
                       }
                }
-        notebooks: {
+        decks: {
                    1: {
                       id: 1,
-                      title: "App Academy Homework",
+                      title: "Javascript",
+                      timeStudied: 1500,
+                      isMastered: false,
                       userId: 1
                       },
                    2: {
                       id: 2,
-                      title: "Exercise",
+                      title: "Python",
+                      timeStudied: 0,
+                      isMastered: false,
                       userId: 1
                       },
                    3: {
                       id: 3,
-                      title: "Shows To Watch",
+                      title: "Docker",
+                      timeStudied: 93500,
+                      isMastered: true,
                       userId: 1
                       }
                    },
-        notes: {
+        flashcards: {
                    1: {
                       id: 1,
-                      title: "Docker Containers",
-                      content: "<strong>THESE ARE HARD</strong>",
-                      userId: 1,
-                      notebookId: 1,
-                      tags: [1]
+                      question: "What is Javascript?",
+                      answer: "An object-oriented computer programming language commonly used to create interactive effects within web browsers.",
+                      confidence: 3,
+                      deckId: 1
                       },
                    2: {
                       id: 2,
-                      title: "Bike Path",
-                      content: "<em>First</em>, go to the park. <em>Then</em>, go to the store. <em>Finally</em>, go home.",
-                      userId: 1,
-                      notebookId: 2,
-                      tags: [2]
+                      question: "What is Python?",
+                      answer: "A high-level general-purpose programming language.",
+                      confidence: 1,
+                      deckId: 2
                       },
                    3: {
                       id: 3,
-                      title: "The Office",
-                      content: "<strong>Toby is the Scranton strangler!</strong>",
-                      userId: 1,
-                      notebookId: 3,
-                      tags: [3]
+                      question: "What is Docker?",
+                      answer: "a set of products that use OS-level virtualization to deliver software in packages called containers.",
+                      confidence: 2,
+                      deckId: 3
                       }
                  },
-        tags: {
-              1: {
-                 id: 1,
-                 name: "App Academy",
-                 user_id: 1
-                 },
-              2: {
-                 id: 2,
-                 name: "Exercise",
-                 user_id: 1
-                 },
-              3: {
-                 id: 3,
-                 name: "Shows",
-                 user_id: 1
-                 }
-              }
             }
