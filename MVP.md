@@ -18,8 +18,7 @@
 ### Flashcards (xx/xx/20, x days)
 * A flashcard prompts the user with a question, and has a hidden answer the user can reveal
 * Users can create and delete flashcards
-* Each flashcard has an:
-    * Owner
+* Each flashcard has a:
     * Deck
     * Question
     * Answer
