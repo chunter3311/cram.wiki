@@ -31,5 +31,4 @@
 * If a user completes a round, indicating a perfect confidence level for every flashcard, the deck is considered "mastered" and the UI is updated to reflect that.
 ### A Production README (xx/xx/20, x days)
 ## Bonus
-### Tags/Categories
 ### Animations
