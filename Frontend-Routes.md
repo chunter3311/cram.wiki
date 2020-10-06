@@ -8,19 +8,15 @@ Splash page
 
 Login page
 
-## /registration
+## /signup
 
 Sign up page
 
-## /users/{id}
+## /users/{id}/decks/
 
-User page w/ all of the user's notes
+All of the user's decks
 
-## /users/{id}/notebooks/
+## /decks/{id}
 
-All of the user's notebooks
-
-## /notebooks/{id}
-
-Shows a particular notebook of the logged in user
+Shows a particular deck of the logged in user
 
