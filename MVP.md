@@ -13,7 +13,7 @@
     * Owner
     * Title
     * Total time spent studying
-    * Mastered Status (Boolean)
+    * Mastered status
         * If a user completes a round, indicating a perfect confidence level for every flashcard, the deck is considered "mastered" and the UI is updated to reflect that.
 ### Flashcards (xx/xx/20, x days)
 * A flashcard prompts the user with a question, and has a hidden answer the user can reveal
