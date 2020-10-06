@@ -10,26 +10,26 @@
 ## Users
 
 * GET api/users/{id}
-  * Returns a user and their notes based on id
+  * Returns a user and their decks based on id
 * POST api/users
   * Signs up a new user
 
-## Notes
+## Flashcards
 
-* POST api/notes
-  * Creates a new note
-* PUT api/notes/{id}
-  * Edit a particular note
-* DELETE api/notes/{id}
-  * Deletes a particular note based on an id
+* POST api/flashcards
+  * Creates a new flashcard
+* PUT api/flashcards/{id}
+  * Edit a particular flashcard
+* DELETE api/flashcards/{id}
+  * Deletes a particular flashcard based on an id
 
-## Notebooks
+## Decks
 
-* GET api/notebooks
-  * Returns all of the notebooks associated with a particular user
-* GET api/notebooks/{id}
-  * Returns a particular notebook and its notes based on id
-* POST api/notebooks
-  * Creates a new notebook
-* DELETE api/notebooks/{id}
-  * Deletes a notebook based on id
+* GET api/decks
+  * Returns all of the decks associated with a particular user
+* GET api/decks/{id}
+  * Returns a particular deck and its flashcards based on id
+* POST api/decks
+  * Creates a new deck
+* DELETE api/decks/{id}
+  * Deletes a deck based on id
